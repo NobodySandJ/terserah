@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Program Keahlian - SMKN 1 Dlanggu</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <header class="bg-white/90 backdrop-blur-lg shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-xl font-bold text-gray-900">SMKN 1 Dlanggu</a>
+            <ul class="hidden md:flex items-center space-x-8">
+                <li><a href="index.html" class="text-gray-600 hover:text-blue-600 font-medium transition-colors">Home</a></li>
+                <li><a href="profil.html" class="text-gray-600 hover:text-blue-600 font-medium transition-colors">Profil</a></li>
+                <li><a href="guru.html" class="text-gray-600 hover:text-blue-600 font-medium transition-colors">Guru</a></li>
+                <li><a href="jurusan.html" class="text-gray-600 hover:text-blue-600 font-medium transition-colors">Jurusan</a></li>
+                <li><a href="berita.html" class="text-gray-600 hover:text-blue-600 font-medium transition-colors">Berita</a></li>
+            </ul>
+            <a href="kontak.html" class="hidden md:block bg-blue-600 text-white font-semibold px-5 py-2 rounded-lg hover:bg-blue-700 transition-transform hover:scale-105">Contact Us</a>
+            <button id="mobile-menu-button" class="md:hidden text-gray-800">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </nav>
+        <div id="mobile-menu" class="hidden md:hidden">
+            </div>
+    </header>
+
+    <main>
+        <section class="bg-blue-600 text-white py-20">
+            <div class="container mx-auto px-6 text-center">
+                <h1 class="text-4xl md:text-5xl font-extrabold">Program Keahlian</h1>
+                <p class="text-lg text-blue-200 mt-4 max-w-3xl mx-auto">Jelajahi enam kompetensi keahlian yang kami tawarkan untuk mempersiapkan Anda menghadapi tantangan industri global.</p>
+            </div>
+        </section>
+
+        <section class="py-20">
+            <div class="container mx-auto px-6">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                    
+                    <div class="bg-white rounded-2xl shadow-xl overflow-hidden flex flex-col transform hover:-translate-y-2 transition-transform duration-300">
+                        <div class="p-8 flex-grow">
+                            <div class="bg-blue-100 text-blue-600 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                                <svg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke-width='1.5' stroke='currentColor' class='w-8 h-8'><path stroke-linecap='round' stroke-linejoin='round' d='M6.75 7.5l3 2.25-3 2.25m4.5 0h3m-9 8.25h13.5A2.25 2.25 0 0021 18V6a2.25 2.25 0 00-2.25-2.25H5.25A2.25 2.25 0 003 6v12a2.25 2.25 0 002.25 2.25z' /></svg>
+                            </div>
+                            <h3 class="text-2xl font-bold text-gray-900 mb-3">Rekayasa Perangkat Lunak (RPL)</h3>
+                            <p class="text-gray-600">Fokus pada proses sistematis untuk membangun aplikasi, mulai dari desain, coding, pengujian, hingga siap digunakan.</p>
+                        </div>
+                        <div class="bg-gray-50 p-4">
+                            <a href="rpl.html" class="font-semibold text-blue-600 hover:text-blue-800 transition-colors">Pelajari Lebih Lanjut &rarr;</a>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-2xl shadow-xl overflow-hidden flex flex-col transform hover:-translate-y-2 transition-transform duration-300">
+                        <div class="p-8 flex-grow">
+                             <div class="bg-blue-100 text-blue-600 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                                <svg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke-width='1.5' stroke='currentColor' class='w-8 h-8'><path stroke-linecap='round' stroke-linejoin='round' d='M8.25 3v1.5M4.5 8.25H3m18 0h-1.5M4.5 12H3m18 0h-1.5m-15 3.75H3m18 0h-1.5M8.25 19.5V21M12 3v1.5m0 15V21m3.75-18v1.5m0 15V21m-9-1.5h10.5a2.25 2.25 0 002.25-2.25V6.75a2.25 2.25 0 00-2.25-2.25H6.75A2.25 2.25 0 004.5 6.75v10.5a2.25 2.25 0 002.25 2.25z' /></svg>
+                            </div>
+                            <h3 class="text-2xl font-bold text-gray-900 mb-3">Teknik Komputer & Jaringan (TKJ)</h3>
+                            <p class="text-gray-600">Membekali siswa dengan kemampuan merakit, menginstalasi, memperbaiki, dan merawat komputer serta infrastruktur jaringannya.</p>
+                        </div>
+                        <div class="bg-gray-50 p-4">
+                            <a href="#" class="font-semibold text-blue-600 hover:text-blue-800 transition-colors">Pelajari Lebih Lanjut &rarr;</a>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-2xl shadow-xl overflow-hidden flex flex-col transform hover:-translate-y-2 transition-transform duration-300">
+                        <div class="p-8 flex-grow">
+                            <div class="bg-blue-100 text-blue-600 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                                <svg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke-width='1.5' stroke='currentColor' class='w-8 h-8'><path stroke-linecap='round' stroke-linejoin='round' d='M15.042 21.672L13.684 16.6m0 0l-2.51 2.225.569-9.47 5.227 7.917-3.286-.672zm-7.518-.267A8.25 8.25 0 1120.25 10.5M8.288 14.212A5.25 5.25 0 1117.25 10.5' /></svg>
+                            </div>
+                            <h3 class="text-2xl font-bold text-gray-900 mb-3">Desain Komunikasi Visual (DKV)</h3>
+                            <p class="text-gray-600">Mempelajari konsep komunikasi menggunakan elemen visual untuk menyampaikan pesan secara efektif melalui berbagai media.</p>
+                        </div>
+                        <div class="bg-gray-50 p-4">
+                            <a href="#" class="font-semibold text-blue-600 hover:text-blue-800 transition-colors">Pelajari Lebih Lanjut &rarr;</a>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-2xl shadow-xl overflow-hidden flex flex-col transform hover:-translate-y-2 transition-transform duration-300">
+                        <div class="p-8 flex-grow">
+                            <div class="bg-blue-100 text-blue-600 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                                <svg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke-width='1.5' stroke='currentColor' class='w-8 h-8'><path stroke-linecap='round' stroke-linejoin='round' d='M15.182 15.182a4.5 4.5 0 01-6.364 0M21 12a9 9 0 11-18 0 9 9 0 0118 0zM9.75 9.75c0 .414-.168.75-.375.75S9 10.164 9 9.75s.168-.75.375-.75.375.336.375.75zm-.375 0h.008v.015h-.008V9.75zm5.625 0c0 .414-.168.75-.375.75s-.375-.336-.375-.75.168-.75.375-.75.375.336.375.75zm-.375 0h.008v.015h-.008V9.75z' /></svg>
+                            </div>
+                            <h3 class="text-2xl font-bold text-gray-900 mb-3">Animasi</h3>
+                            <p class="text-gray-600">Fokus pada proses penciptaan gambar bergerak, mulai dari konsep cerita, desain karakter, hingga produksi animasi 2D dan 3D.</p>
+                        </div>
+                        <div class="bg-gray-50 p-4">
+                            <a href="#" class="font-semibold text-blue-600 hover:text-blue-800 transition-colors">Pelajari Lebih Lanjut &rarr;</a>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-2xl shadow-xl overflow-hidden flex flex-col transform hover:-translate-y-2 transition-transform duration-300">
+                        <div class="p-8 flex-grow">
+                            <div class="bg-blue-100 text-blue-600 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                                <svg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke-width='1.5' stroke='currentColor' class='w-8 h-8'><path stroke-linecap='round' stroke-linejoin='round' d='M21.75 9.75v4.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V9.75m19.5 0a2.25 2.25 0 00-2.25-2.25H4.5A2.25 2.25 0 002.25 9.75m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 11.91a2.25 2.25 0 01-1.07-1.916V9.75' /></svg>
+                            </div>
+                            <h3 class="text-2xl font-bold text-gray-900 mb-3">Kuliner</h3>
+                            <p class="text-gray-600">Mempelajari seni mengolah makanan dan minuman, teknik memasak, pastry & bakery, hingga manajemen usaha kuliner.</p>
+                        </div>
+                        <div class="bg-gray-50 p-4">
+                            <a href="#" class="font-semibold text-blue-600 hover:text-blue-800 transition-colors">Pelajari Lebih Lanjut &rarr;</a>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-2xl shadow-xl overflow-hidden flex flex-col transform hover:-translate-y-2 transition-transform duration-300">
+                        <div class="p-8 flex-grow">
+                            <div class="bg-blue-100 text-blue-600 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                               <svg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke-width='1.5' stroke='currentColor' class='w-8 h-8'><path stroke-linecap='round' stroke-linejoin='round' d='M3.75 21h16.5M4.5 3h15M5.25 3v18m13.5-18v18M9 6.75h1.5m-1.5 3h1.5m-1.5 3h1.5m3-6h1.5m-1.5 3h1.5m-1.5 3h1.5M9 21v-3.375c0-.621.504-1.125 1.125-1.125h3.75c.621 0 1.125.504 1.125 1.125V21' /></svg>
+                            </div>
+                            <h3 class="text-2xl font-bold text-gray-900 mb-3">Perhotelan</h3>
+                            <p class="text-gray-600">Mempersiapkan siswa berkarir di industri pariwisata, mencakup front office, housekeeping, laundry, dan F&B service.</p>
+                        </div>
+                        <div class="bg-gray-50 p-4">
+                            <a href="#" class="font-semibold text-blue-600 hover:text-blue-800 transition-colors">Pelajari Lebih Lanjut &rarr;</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+    
+    <footer id="footer" class="bg-gray-900 text-white">
+        <div class="container mx-auto px-6 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left">
+                <div>
+                    <h3 class="text-2xl font-bold mb-4">SMKN 1 Dlanggu</h3>
+                    <p class="text-gray-400">Lembaga pendidikan vokasi yang berdedikasi untuk mencetak lulusan yang kompeten, berkarakter, dan siap menghadapi tantangan global.</p>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Navigasi</h3>
+                    <ul class="space-y-2">
+                         <li><a href="index.html" class="text-gray-400 hover:text-white">Home</a></li>
+                        <li><a href="profil.html" class="text-gray-400 hover:text-white">Profil</a></li>
+                        <li><a href="guru.html" class="text-gray-400 hover:text-white">Guru</a></li>
+                        <li><a href="jurusan.html" class="text-gray-400 hover:text-white">Jurusan</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Hubungi Kami</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>Jl. Raya Dlanggu No. 1, Mojokerto</li>
+                        <li>+62-000-0000-0000</li>
+                        <li>dummy@smkn1.dlanggu.sch.id</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-12 border-t border-gray-800 pt-8 text-center text-gray-500">
+                <p>&copy; 2025 SMKN 1 Dlanggu. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <script>
+        document.getElementById('mobile-menu-button').addEventListener('click', function () {
+            var menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMKN 1 Dlanggu - Unggul, Kreatif, Siap Kerja</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <header class="bg-white/90 backdrop-blur-lg shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-xl font-bold text-gray-900">SMKN 1 Dlanggu</a>
+            
+            <ul class="hidden md:flex items-center space-x-8">
+                <li><a href="index.html" class="text-gray-600 hover:text-blue-600 font-medium transition-colors">Home</a></li>
+                <li><a href="profil.html" class="text-gray-600 hover:text-blue-600 font-medium transition-colors">Profil</a></li>
+                <li><a href="guru.html" class="text-gray-600 hover:text-blue-600 font-medium transition-colors">Guru</a></li>
+                <li><a href="jurusan.html" class="text-gray-600 hover:text-blue-600 font-medium transition-colors">Jurusan</a></li>
+                <li><a href="berita.html" class="text-gray-600 hover:text-blue-600 font-medium transition-colors">Berita</a></li>
+            </ul>
+            <a href="kontak.html" class="hidden md:block bg-blue-600 text-white font-semibold px-5 py-2 rounded-lg hover:bg-blue-700 transition-transform hover:scale-105">Contact Us</a>
+
+            <button id="mobile-menu-button" class="md:hidden text-gray-800">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </nav>
+        <div id="mobile-menu" class="hidden md:hidden">
+            <ul class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <li><a href="index.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-white hover:bg-blue-600">Home</a></li>
+                <li><a href="profil.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-white hover:bg-blue-600">Profil</a></li>
+                <li><a href="guru.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-white hover:bg-blue-600">Guru</a></li>
+                </ul>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="h-screen bg-cover bg-center flex items-center justify-center relative">
+            </section>
+
+        <section id="sambutan" class="py-20 bg-gray-100">
+            <div id="sambutan-container" class="container mx-auto px-6 flex flex-wrap items-center">
+                </div>
+        </section>
+        
+        <section id="berita" class="py-20">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-4xl font-extrabold text-gray-900">Berita & Kegiatan Terkini</h2>
+                    <p class="text-gray-600 mt-4 max-w-2xl mx-auto">Ikuti informasi terbaru seputar prestasi, kegiatan, dan inovasi dari sekolah kami.</p>
+                </div>
+                <div id="berita-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    </div>
+            </div>
+        </section>
+        
+        <section id="jurusan" class="py-20 bg-gray-100">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-4xl font-extrabold text-gray-900">Program Keahlian Unggulan</h2>
+                    <p class="text-gray-600 mt-4 max-w-2xl mx-auto">Kami menyediakan berbagai program keahlian yang relevan dengan kebutuhan industri masa kini.</p>
+                </div>
+                <div id="jurusan-container" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                    </div>
+            </div>
+        </section>
+
+        <section id="faq" class="py-20">
+            <div class="container mx-auto px-6 max-w-4xl">
+                <div class="text-center mb-12">
+                    <h2 class="text-4xl font-extrabold text-gray-900">Frequently Asked Questions (FAQ)</h2>
+                    <p class="text-gray-600 mt-4">Jawaban untuk beberapa pertanyaan yang paling sering diajukan tentang sekolah kami.</p>
+                </div>
+                <div id="faq-container">
+                    </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer id="footer" class="bg-gray-900 text-white">
+        <div class="container mx-auto px-6 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left">
+                <div>
+                    <h3 class="text-2xl font-bold mb-4">SMKN 1 Dlanggu</h3>
+                    <p class="text-gray-400">Lembaga pendidikan vokasi yang berdedikasi untuk mencetak lulusan yang kompeten, berkarakter, dan siap menghadapi tantangan global.</p>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Navigasi</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#sambutan" class="text-gray-400 hover:text-white">Sambutan</a></li>
+                        <li><a href="#berita" class="text-gray-400 hover:text-white">Berita</a></li>
+                        <li><a href="#jurusan" class="text-gray-400 hover:text-white">Jurusan</a></li>
+                        <li><a href="#faq" class="text-gray-400 hover:text-white">FAQ</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Hubungi Kami</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>Jl. Raya Dlanggu No. 1, Mojokerto</li>
+                        <li>+62-000-0000-0000</li>
+                        <li>dummy@smkn1.dlanggu.sch.id</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-12 border-t border-gray-800 pt-8 text-center text-gray-500">
+                <p>&copy; 2025 SMKN 1 Dlanggu. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

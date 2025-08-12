@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+    scroll-behavior: smooth;
+}
+
+/* Style untuk Accordion FAQ */
+.faq-answer {
+    overflow: hidden;
+    max-height: 0;
+    transition: max-height 0.5s cubic-bezier(0, 1, 0, 1);
+}
+
+.faq-question.active + .faq-answer {
+    transition: max-height 1s ease-in-out;
+    max-height: 1000px; /* Cukup besar untuk menampung konten */
+}
+
+/* Rotasi ikon panah pada FAQ */
+.faq-question .arrow-icon {
+    transition: transform 0.3s ease;
+}
+
+.faq-question.active .arrow-icon {
+    transform: rotate(180deg);
+}

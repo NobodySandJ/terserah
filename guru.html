@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daftar Guru - SMKN 1 Dlanggu</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <header class="bg-white/90 backdrop-blur-lg shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-xl font-bold text-gray-900">SMKN 1 Dlanggu</a>
+            <ul class="hidden md:flex items-center space-x-8">
+                <li><a href="index.html" class="text-gray-600 hover:text-blue-600 font-medium transition-colors">Home</a></li>
+                <li><a href="profil.html" class="text-gray-600 hover:text-blue-600 font-medium transition-colors">Profil</a></li>
+                <li><a href="guru.html" class="text-gray-600 hover:text-blue-600 font-medium transition-colors">Guru</a></li>
+                <li><a href="jurusan.html" class="text-gray-600 hover:text-blue-600 font-medium transition-colors">Jurusan</a></li>
+                <li><a href="berita.html" class="text-gray-600 hover:text-blue-600 font-medium transition-colors">Berita</a></li>
+            </ul>
+            <a href="kontak.html" class="hidden md:block bg-blue-600 text-white font-semibold px-5 py-2 rounded-lg hover:bg-blue-700 transition-transform hover:scale-105">Contact Us</a>
+            <button id="mobile-menu-button" class="md:hidden text-gray-800">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </nav>
+        <div id="mobile-menu" class="hidden md:hidden">
+            </div>
+    </header>
+
+    <main class="container mx-auto px-6 py-16">
+        <div class="text-center mb-12">
+            <h1 class="text-4xl md:text-5xl font-extrabold text-gray-900">Staf & Tenaga Pendidik</h1>
+            <p class="text-lg text-gray-600 mt-4">Pilar utama di balik pendidikan berkualitas di SMKN 1 Dlanggu.</p>
+        </div>
+
+        <section id="manajemen">
+            <h2 class="text-3xl font-bold text-gray-900 mb-8 border-l-4 border-blue-600 pl-4">Jajaran Manajemen</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="font-bold text-lg">NIZAR AGUS D,S.Kom., M.Pd.</h3>
+                    <p class="text-gray-600">Wakasek Bidang Kurikulum</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="font-bold text-lg">HUDDY ISWANTO, S.Kom</h3>
+                    <p class="text-gray-600">Wakasek Bidang Humas, Dunia Usaha Dan Dunia Industri</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="font-bold text-lg">SAMSUL HADI, S.Pd.</h3>
+                    <p class="text-gray-600">Wakasek Bidang Kesiswaan</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="font-bold text-lg">FRANS UMILA, S.PD.</h3>
+                    <p class="text-gray-600">Waka Bidang Sarana Dan Prasarana</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="font-bold text-lg">ANTONIUS YUDHA S,S.E.,Μ.Μ.</h3>
+                    <p class="text-gray-600">Kepala Administrasi Satuan Pendidikan (Arsiparis)</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="font-bold text-lg">KINAAH, S.Pd., M.Pd.</h3>
+                    <p class="text-gray-600">Bendahara BOS</p>
+                </div>
+                 <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="font-bold text-lg">SUHARTINI, S.Pd.</h3>
+                    <p class="text-gray-600">Bendahara BPOPP</p>
+                </div>
+                 <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="font-bold text-lg">SUPARTININGSIH, S.Pd.</h3>
+                    <p class="text-gray-600">Bendahara Pelaksana Komite</p>
+                </div>
+                 <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="font-bold text-lg">GANGSAR SANTOSA, S.Pd., M.Pd.</h3>
+                    <p class="text-gray-600">Pengembang Sekolah / EDS</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="guru-mapel" class="mt-16">
+            <h2 class="text-3xl font-bold text-gray-900 mb-8 border-l-4 border-blue-600 pl-4">Guru Mata Pelajaran</h2>
+            
+            <div class="mb-8">
+                <h3 class="text-2xl font-semibold text-gray-800 mb-4">Bahasa Indonesia</h3>
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">1. Gangsar Santosa, S.Pd. [cite_start]M.Pd. [cite: 71]</p>
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">2. [cite_start]Ervina Rutin S.S.Pd., M.Pd. [cite: 71]</p>
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">3. [cite_start]Lilik Sulistiani,S.pd. [cite: 72]</p>
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">4. [cite_start]Dwi ema N.S.Pd. [cite: 73]</p>
+                    [cite_start]<p class="bg-blue-50 text-blue-800 p-3 rounded-md">5. lswatiS.Pd. [cite: 74]</p>
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">6. [cite_start]Dwi puji A,S.Pd. [cite: 75]</p>
+                </div>
+            </div>
+
+            <div class="mb-8">
+                <h3 class="text-2xl font-semibold text-gray-800 mb-4">Bahasa Jawa</h3>
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">1. [cite_start]Denik Nurcahyanti, S. Pd. [cite: 77]</p>
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">2. [cite_start]Rio Teguh Prakoso, S.Sn. [cite: 78]</p>
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">3. [cite_start]Dian Masruroh, S. Pd. [cite: 79]</p>
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">4. [cite_start]Novita Febrina, S. Pd. [cite: 80]</p>
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">5. [cite_start]Haridyanti Wahyuningsih, S. Pd. [cite: 81]</p>
+                </div>
+            </div>
+
+            <div class="mb-8">
+                <h3 class="text-2xl font-semibold text-gray-800 mb-4">Agama</h3>
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">1. [cite_start]Abdul Syakur, S.Ag, M.FILI [cite: 83]</p>
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">2. [cite_start]Choirul Mustakhim, S.Pd.I [cite: 84]</p>
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">3. [cite_start]M Faiz aynurrohim, S.Pd. [cite: 85]</p>
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">4. [cite_start]Muhammad Nur Hakim, M.Pd.I. [cite: 86]</p>
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">5. [cite_start]Mochamad Saifudin, S.Pd, Gr [cite: 87]</p>
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">6. [cite_start]Samuel Heru Pribadi, S.Th. [cite: 88]</p>
+                </div>
+            </div>
+
+            <div class="mb-8">
+                <h3 class="text-2xl font-semibold text-gray-800 mb-4">PKN</h3>
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">1. [cite_start]Erna sri indrawati, S.Pd. [cite: 90]</p>
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">2. [cite_start]Rini Tugaswati, S.Pd., M.Pd. [cite: 91]</p>
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">3. [cite_start]Lukman fajar, S.Pd. [cite: 92]</p>
+                </div>
+            </div>
+
+            <div class="mb-8">
+                <h3 class="text-2xl font-semibold text-gray-800 mb-4">IPAS</h3>
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">1. [cite_start]LAgustin wahyu m.S.Pd. [cite: 94]</p>
+                    [cite_start]<p class="bg-blue-50 text-blue-800 p-3 rounded-md">2. ida Nurdiana, S Si [cite: 95]</p>
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">3. [cite_start]Reny zuliati S.Pd. [cite: 96]</p>
+                </div>
+            </div>
+
+            <div class="mb-8">
+                <h3 class="text-2xl font-semibold text-gray-800 mb-4">Sejarah</h3>
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">1. [cite_start]Denik Nurcahyanti, S. Pd. [cite: 98]</p>
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">2. [cite_start]Windar Nur Diana, S. Pd. [cite: 99]</p>
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">3. [cite_start]Chusnul Dewi Umaroh, S. Pd [cite: 100]</p>
+                </div>
+            </div>
+
+             <div class="mb-8">
+                <h3 class="text-2xl font-semibold text-gray-800 mb-4">PJOK</h3>
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">1. [cite_start]Heri Purnomo, S.Pd., M.M. [cite: 102]</p>
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">2. [cite_start]M Nuh Miqdad Al-Ghofari, S.Pd. [cite: 103]</p>
+                </div>
+            </div>
+
+            <div class="mb-8">
+                <h3 class="text-2xl font-semibold text-gray-800 mb-4">Bahasa Inggris</h3>
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">1. [cite_start]Titik Mardiati, S.Pd., M.Pd. [cite: 105]</p>
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">2. [cite_start]Dian Alfianto, S.Pd. [cite: 106]</p>
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">3. [cite_start]Tyas Handriani, S.Pd. [cite: 107]</p>
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">4. [cite_start]Latifah Fidiyanti, S.Pd. [cite: 108]</p>
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">5. [cite_start]Tarmudji, S.Pd. [cite: 109]</p>
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">6. [cite_start]Tatin Ro'aita S. S.Pd [cite: 110]</p>
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">7. [cite_start]Mohammad Taufiq, S.Pd., Gr [cite: 111]</p>
+                </div>
+            </div>
+
+            <div class="mb-8">
+                <h3 class="text-2xl font-semibold text-gray-800 mb-4">Seni Budaya</h3>
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">1. [cite_start]Rio Teguh Prakoso, S.Sn. [cite: 113]</p>
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">2. [cite_start]Dian Masruroh, S. Pd. [cite: 114]</p>
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">3. [cite_start]Novita Febrina, S. Pd. [cite: 115]</p>
+                </div>
+            </div>
+
+            <div class="mb-8">
+                <h3 class="text-2xl font-semibold text-gray-800 mb-4">MATEMATIKA</h3>
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">1. [cite_start]Totok sugianto, S.Pd. [cite: 117]</p>
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">2. [cite_start]Frans umila S.Pd. [cite: 117]</p>
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">3. [cite_start]Kinaah, S.Pd, M.Pd. [cite: 118]</p>
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">4. [cite_start]Samsul Hadi S.pd [cite: 119]</p>
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">5. Febriana eka Y,S.pd. [cite_start]M.Pd. [cite: 120]</p>
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">6. [cite_start]Ahmad munawir S.Pd. [cite: 121]</p>
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">7. [cite_start]Marmik yuliawati,S.Pd.Gr [cite: 122]</p>
+                </div>
+            </div>
+
+            <div class="mb-8">
+                <h3 class="text-2xl font-semibold text-gray-800 mb-4">Kewirausahaan</h3>
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">1. [cite_start]Abdul Kohor, S.E, M.M. [cite: 124]</p>
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">2. [cite_start]Sariningsih, SE [cite: 125]</p>
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">3. [cite_start]Lukman Sunadi, S. Pd, Gr. [cite: 126]</p>
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">4. [cite_start]Chusnul Chotimah, S. Pd., Gr. [cite: 127]</p>
+                </div>
+            </div>
+            
+            <div class="mb-8">
+                <h3 class="text-2xl font-semibold text-gray-800 mb-4">BK</h3>
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">1. [cite_start]Anny Fithrotin, S.Psi, M.Pd.. [cite: 129]</p>
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">2. [cite_start]Eko Setyawan, S.Pd [cite: 130]</p>
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">3. [cite_start]Endang Setyowati, S.Pd, Gr. [cite: 131]</p>
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">4. [cite_start]Dian Nur Hidayati, S.Pd. [cite: 132]</p>
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">5. [cite_start]Imam Sodikin, S.Pd. [cite: 133]</p>
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">6. [cite_start]Nurul Mahmudah, S.Pd [cite: 134]</p>
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">7. [cite_start]Arie Chandra Hermawan, S.Pd. [cite: 135]</p>
+                    <p class="bg-blue-50 text-blue-800 p-3 rounded-md">8. [cite_start]Mukhamad choirul S.Pd, Gr.. [cite: 136]</p>
+                </div>
+            </div>
+
+        </section>
+    </main>
+    
+    <footer id="footer" class="bg-gray-900 text-white">
+        <div class="container mx-auto px-6 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left">
+                <div>
+                    <h3 class="text-2xl font-bold mb-4">SMKN 1 Dlanggu</h3>
+                    <p class="text-gray-400">Lembaga pendidikan vokasi yang berdedikasi untuk mencetak lulusan yang kompeten, berkarakter, dan siap menghadapi tantangan global.</p>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Navigasi</h3>
+                    <ul class="space-y-2">
+                         <li><a href="index.html" class="text-gray-400 hover:text-white">Home</a></li>
+                        <li><a href="profil.html" class="text-gray-400 hover:text-white">Profil</a></li>
+                        <li><a href="guru.html" class="text-gray-400 hover:text-white">Guru</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Hubungi Kami</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>Jl. Raya Dianggu No. 1, Mojokerto</li>
+                        <li>+62-000-0000-0000</li>
+                        <li>dummy@smkn1.dlanggu.sch.id</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-12 border-t border-gray-800 pt-8 text-center text-gray-500">
+                <p>&copy; 2025 SMKN 1 Dlanggu. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <script>
+        document.getElementById('mobile-menu-button').addEventListener('click', function () {
+            var menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+    </script>
+
+</body>
+</html>
